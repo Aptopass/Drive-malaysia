@@ -1,0 +1,19 @@
+[
+    {
+        "question": "What does a continuous yellow line on the road mean in Malaysia?",
+        "options": [
+            "Overtaking allowed",
+            "No overtaking",
+            "Parking allowed",
+            "Stop line"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A continuous yellow line in Malaysia means no overtaking is allowed."
+    },
+    {
+        "question": "What is the speed limit in residential areas in Malaysia?",
+        "options": ["40 km/h", "50 km/h", "60 km/h", "70 km/h"],
+        "correctAnswer": 0,
+        "explanation": "The speed limit in residential areas in Malaysia is typically 40 km/h unless otherwise posted."
+    }
+]
